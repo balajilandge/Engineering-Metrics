@@ -1,0 +1,152 @@
+{
+  "schema_version": 2,
+  "repo": "openai/codex",
+  "month": "2026-11",
+  "period": {
+    "start": "2026-11-01T00:00:00Z",
+    "end": "2026-11-30T23:59:59Z"
+  },
+  "generated_at": "2026-12-01T20:43:13.167871Z",
+  "sources": [
+    {
+      "name": "pull_requests",
+      "availability": "ok",
+      "detail": "2943 pull requests in window"
+    },
+    {
+      "name": "reviews",
+      "availability": "ok",
+      "detail": "reviews read for 2 of 2 PRs"
+    },
+    {
+      "name": "board",
+      "availability": "unconfigured",
+      "detail": "no path configured"
+    },
+    {
+      "name": "deploys",
+      "availability": "empty",
+      "detail": "repo publishes no GitHub Deployments in window"
+    },
+    {
+      "name": "incidents",
+      "availability": "unconfigured",
+      "detail": "no path configured"
+    }
+  ],
+  "non_substantive_types": [
+    "dependency",
+    "config",
+    "docs"
+  ],
+  "team": {
+    "dora": [
+      {
+        "name": "deployment_frequency",
+        "value": null,
+        "unit": "per day",
+        "basis": "insufficient evidence — needs a deploy feed (DEPLOYS_PATH) or GitHub Deployments; merges are not deploys",
+        "available": false
+      },
+      {
+        "name": "lead_time_for_changes",
+        "value": null,
+        "unit": "hours",
+        "basis": "insufficient evidence — needs at least one merged PR in the month",
+        "available": false
+      },
+      {
+        "name": "change_failure_rate",
+        "value": null,
+        "unit": "%",
+        "basis": "insufficient evidence — needs an incident feed (INCIDENTS_PATH); revert rate is a weak proxy",
+        "available": false
+      },
+      {
+        "name": "time_to_restore",
+        "value": null,
+        "unit": "hours",
+        "basis": "insufficient evidence — needs an incident feed (INCIDENTS_PATH) with resolved_at",
+        "available": false
+      }
+    ],
+    "flow": [
+      {
+        "name": "review_latency",
+        "value": null,
+        "unit": "hours",
+        "basis": "insufficient evidence — needs a review by someone other than the author — none of the 2 PRs inspected had one",
+        "available": false
+      },
+      {
+        "name": "work_in_progress",
+        "value": 1.0,
+        "unit": "PRs",
+        "basis": "median concurrently-open PRs (proxy: no board feed configured)",
+        "available": true
+      },
+      {
+        "name": "carryover",
+        "value": null,
+        "unit": "%",
+        "basis": "insufficient evidence — needs merged PRs in the month",
+        "available": false
+      }
+    ],
+    "totals": {
+      "prs_created": 2,
+      "prs_merged": 0,
+      "contributors": 1,
+      "merged_by_type": {
+        "dependency": 0,
+        "config": 0,
+        "docs": 0,
+        "test": 0,
+        "fix": 0,
+        "feature": 0
+      },
+      "reverts": 0
+    }
+  },
+  "cohort": {
+    "contributors_total": 1,
+    "engineers_reported": 1,
+    "capped": false,
+    "rule": "",
+    "note": ""
+  },
+  "individuals": [
+    {
+      "engineer": "akira-oai",
+      "profile_url": "https://github.com/akira-oai",
+      "throughput": {
+        "prs_created": 2,
+        "prs_merged": 0,
+        "prs_merged_substantive": 0,
+        "by_type": {
+          "dependency": 0,
+          "config": 0,
+          "docs": 0,
+          "test": 0,
+          "fix": 0,
+          "feature": 0
+        },
+        "median_churn": null,
+        "median_time_to_merge_h": null
+      },
+      "reviews": {
+        "given": 0,
+        "authors_reviewed": 0,
+        "median_latency_h": null,
+        "changes_requested_given": 0
+      },
+      "rework": {
+        "prs_with_changes_requested": 0,
+        "measured_over": 0,
+        "rate_pct": null,
+        "reverts_authored": 0
+      },
+      "evidence_prs": []
+    }
+  ]
+}

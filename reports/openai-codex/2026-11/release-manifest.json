@@ -1,0 +1,16 @@
+{
+  "repo": "openai/codex",
+  "month": "2026-11",
+  "engineer_pages_released_at": "2026-12-01T20:43:13.168380Z",
+  "engineer_pages": 1,
+  "audiences_released": [
+    "engineer"
+  ],
+  "cohort": {
+    "contributors_total": 1,
+    "engineers_reported": 1,
+    "capped": false,
+    "rule": "",
+    "note": ""
+  }
+}
