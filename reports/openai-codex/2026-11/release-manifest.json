@@ -4,7 +4,10 @@
   "engineer_pages_released_at": "2026-12-01T20:43:13.168380Z",
   "engineer_pages": 1,
   "audiences_released": [
-    "engineer"
+    "engineer",
+    "em",
+    "squad_lead",
+    "founder"
   ],
   "cohort": {
     "contributors_total": 1,
@@ -12,5 +15,6 @@
     "capped": false,
     "rule": "",
     "note": ""
-  }
+  },
+  "manager_pages_released_at": "2026-12-03T01:55:36.094846Z"
 }
